@@ -1,0 +1,29 @@
+{
+  "git_product_commit": "c482b273b8f507fe4ac651b440aa7533a1b77d15",
+  "git_api_tree": "2b22f2c858bbed63f4f2bcdc712895a21098bd18",
+  "recorded_at": "2026-12-05T23:17:26.291489+09:00",
+  "datasets": {
+    "docs/evaluation/final065fix_agent_cases.jsonl": {
+      "sha256": "1045b1d8d3fe3ecc2c19407f7b412e497bb0127555738b383721ef8b1ff704dd",
+      "rows": 1000
+    },
+    "docs/evaluation/final065fix_agent_independent.jsonl": {
+      "sha256": "b5c754ed2994ef2c1a2acc6c3c34ee0f6a249170c52728b009f96a8b8b22d4b9",
+      "rows": 200
+    },
+    "docs/evaluation/final065fix_language_cases.jsonl": {
+      "sha256": "fb1ba15d81bf0dd7d302615e4b9a0afc609f19502ea07fbb15bd2e637c7067ab",
+      "rows": 600
+    },
+    "docs/evaluation/final065fix_language_independent.jsonl": {
+      "sha256": "1990a639dafa7c1ce405cc37f43d67a4ac58047f09e12b783e6db723cfe82389",
+      "rows": 100
+    }
+  },
+  "contracts": {
+    "agent": "final06-5-v2",
+    "language_raw": "final05-fix-language-v1",
+    "language_semantic": "final06-5-fix-v3"
+  },
+  "independence": "New synthetic prompts with untouched scoring after freeze. Authored within the same development task, no human-independent annotation."
+}

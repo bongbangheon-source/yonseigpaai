@@ -1,0 +1,29 @@
+{
+  "git_product_commit": "01a42f85e5d7e5eb9845d418323fc0681f0db5cb",
+  "git_api_tree": "ea7ded2b70636d776df7d774ff08fe6a94c9d9b8",
+  "timestamp": "2026-12-06T01:32:41.450835+09:00",
+  "data": {
+    "docs/evaluation/final065fix2r10_agent_cases.jsonl": {
+      "rows": 1000,
+      "sha256": "2abd9769300c05fa2651498947fae9a3603b885520f670a56fc27a8f164e5e48"
+    },
+    "docs/evaluation/final065fix2r10_agent_independent.jsonl": {
+      "rows": 200,
+      "sha256": "6618795d3021468d13a3b9fd845c0c1f29cd1a8154cf3c8c9fa1289d2b5c79b2"
+    },
+    "docs/evaluation/final065fix2r10_language_cases.jsonl": {
+      "rows": 600,
+      "sha256": "7d3a215869902b62bf7c626da53b4bf424312998dfec33527264a273a36d369d"
+    },
+    "docs/evaluation/final065fix2r10_language_independent.jsonl": {
+      "rows": 100,
+      "sha256": "714a3fd44654dae7b6204f5d6bdb58deb6184d6367da9e1019ba72d2cd50c9ac"
+    }
+  },
+  "provenance": "New independent Agent cases generated before execution. Untouched ROUND 008 language cases retained byte-for-byte and re-run on this product commit.",
+  "contracts": {
+    "agent": "final06-5-v2",
+    "raw_language": "final05-fix-language-v1",
+    "semantic_language": "final06-5-fix-v3"
+  }
+}

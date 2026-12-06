@@ -1,0 +1,2283 @@
+{
+  "version": "3fcc7bdad5d10326376de8a880cddc68ad531224ecddc6a263d3475d5cae4ec3",
+  "families": {
+    "regular_single": {
+      "selected": 2,
+      "versions": [
+        1,
+        2
+      ],
+      "state": "ADOPTED"
+    },
+    "commerce_undecided": {
+      "selected": 4,
+      "versions": [
+        3,
+        4,
+        21
+      ],
+      "state": "ADOPTED"
+    },
+    "global_basic_education": {
+      "selected": 5,
+      "versions": [
+        5,
+        7,
+        8
+      ],
+      "state": "ADOPTED"
+    },
+    "economics_primary_double": {
+      "selected": 6,
+      "versions": [
+        6
+      ],
+      "state": "ADOPTED"
+    },
+    "economics_secondary_double": {
+      "selected": 11,
+      "versions": [
+        9,
+        10,
+        11
+      ],
+      "state": "ADOPTED"
+    },
+    "degree_transfer": {
+      "selected": 14,
+      "versions": [
+        12,
+        13,
+        14
+      ],
+      "state": "ADOPTED"
+    },
+    "expected_graduate_double": {
+      "selected": 15,
+      "versions": [
+        15,
+        16
+      ],
+      "state": "ADOPTED"
+    },
+    "minor": {
+      "selected": 18,
+      "versions": [
+        17,
+        18
+      ],
+      "state": "ADOPTED"
+    },
+    "advanced_major": {
+      "selected": 19,
+      "versions": [
+        19
+      ],
+      "state": "ADOPTED"
+    },
+    "micro_major": {
+      "selected": 20,
+      "versions": [
+        20
+      ],
+      "state": "ADOPTED"
+    }
+  },
+  "versions": [
+    {
+      "sheet": 1,
+      "title": "1.단일전공(일반편입생 포함)_수정",
+      "revision": 1,
+      "date": null,
+      "fingerprint": "3a087fc4307ed9e47ca6ab831a8b350b6434ad9135b760346d96e5dafacce698"
+    },
+    {
+      "sheet": 2,
+      "title": "1.단일전공(일반편입생 포함)_수정2",
+      "revision": 2,
+      "date": null,
+      "fingerprint": "700ad076027cad79b1d4c723443f1176abb1f77aaa8ab6d1e410c2f3e63aee4e"
+    },
+    {
+      "sheet": 3,
+      "title": "3. 2025 이후 상경계열_수정",
+      "revision": 1,
+      "date": null,
+      "fingerprint": "6136cb2d9b9931f2ebf41e5deaf74fe010623504ffa82385d55ba52b07e059ef"
+    },
+    {
+      "sheet": 4,
+      "title": "1-2. 2025 이후 상경계열_수정2",
+      "revision": 2,
+      "date": null,
+      "fingerprint": "2187c132af61e13a82c329387d30a3d4e83eb7f7158093f6d1438b908b9e32d6"
+    },
+    {
+      "sheet": 5,
+      "title": "1-3.단일전공(글로벌기초교육학부 입학자용)_수정2",
+      "revision": 2,
+      "date": null,
+      "fingerprint": "b96f94195ac7ea4969e0a7e9f8da39648abc4b8499fff8313c2b7cfd96aca0df"
+    },
+    {
+      "sheet": 6,
+      "title": "2_1.캠퍼스내 복수전공_경제학 본전공자의 이중전공",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "c7613b27dfeb78a7afdfd634d9d4e639c0e070f49a15c0255cf2ef36a645bc4d"
+    },
+    {
+      "sheet": 7,
+      "title": "2-1.단일전공(글로벌기초교육학부 입학자용)_수정",
+      "revision": 1,
+      "date": null,
+      "fingerprint": "ebbcf3af44fc640dd1d2cefcbaada08266e9dbf7c4f9f6d42d866c43da148aec"
+    },
+    {
+      "sheet": 8,
+      "title": "2-1.단일전공(글로벌기초교육학부 입학자용)",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "af655a4324a42de377ad575f703a59d164a573ff2803a72ce8fd7b2b8ff28c96"
+    },
+    {
+      "sheet": 9,
+      "title": "2-2.캠퍼스내 복수전공",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "a0743ec6dc78560d49e0c108e982a2a604f5a74703bf0c022c3b18c15adb7eb0"
+    },
+    {
+      "sheet": 10,
+      "title": "2-2.캠퍼스내 복수전공_수정",
+      "revision": 1,
+      "date": null,
+      "fingerprint": "a2241590bf30d89fe55f8615c88904edaa9a2d2dec8eb1a9e68e39ed2536253a"
+    },
+    {
+      "sheet": 11,
+      "title": "2-2.캠퍼스내 복수전공_타전공자의 경제학 이중전공",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "454aef1f4cdbf479fd6bc81e552786346063198dfe5c6f2989f995659b06f706"
+    },
+    {
+      "sheet": 12,
+      "title": "2-3.학사편입",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "9f8c3ae16a4c6703bf0fc41bab10459cd64442201f59978dac18cdb363e01987"
+    },
+    {
+      "sheet": 13,
+      "title": "2-3.학사편입_수정",
+      "revision": 1,
+      "date": null,
+      "fingerprint": "163d7cf7f29ceb52b8a0814451a4b04b5f28817d1f41e136702b68e24552fcf3"
+    },
+    {
+      "sheet": 14,
+      "title": "2-3.학사편입_수정2",
+      "revision": 2,
+      "date": null,
+      "fingerprint": "28d2ca07a814033624ba0292b6589505cdb111e1c1f41140deffedb956600bc1"
+    },
+    {
+      "sheet": 15,
+      "title": "2-4.졸업예정자 복수전공_수정2",
+      "revision": 2,
+      "date": null,
+      "fingerprint": "773551d6e148d0b3613128b7b061da1da5d464172cfd5b2176b92ef73019f0c9"
+    },
+    {
+      "sheet": 16,
+      "title": "2-4.졸업예정자 복수전공_수정",
+      "revision": 1,
+      "date": null,
+      "fingerprint": "cfd40a06c21ce4d61a675d77e43aed76c3f8e952687dcb5efc6920a388e05ef0"
+    },
+    {
+      "sheet": 17,
+      "title": "2-5.부전공",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "e1814577e5ed296a456f969b4e16956e2f24dbf8ca42b7b19346adbf61a740f8"
+    },
+    {
+      "sheet": 18,
+      "title": "2-5.부전공_수정2",
+      "revision": 2,
+      "date": null,
+      "fingerprint": "5383e5bf530d6680f0267f8730b7c196db591d9ff66aa5b17de7de46282fd6db"
+    },
+    {
+      "sheet": 19,
+      "title": "2-6.심화전공",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "14d54f49f2a672cdeba85ecbb5f7491bb4e0fed2f94e4f1ab82b05f57944f35b"
+    },
+    {
+      "sheet": 20,
+      "title": "2-7 마이크로전공",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "0341d8ec46b88762fcebe5a868a8e704d043b8aa8935311914223b7160062257"
+    },
+    {
+      "sheet": 21,
+      "title": "3. 2025 이후 상경계열",
+      "revision": 0,
+      "date": null,
+      "fingerprint": "dff238ea7926e668a13616a81b8f781317b0d0de05e709cce5d332dd56a968d9"
+    }
+  ],
+  "packs": [
+    {
+      "route": "regular_single",
+      "sheet": 2,
+      "first": 2023,
+      "last": 2024,
+      "rules": [
+        {
+          "id": "major_foundation_24",
+          "kind": "required",
+          "source": "A13 시트 2 G24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_25",
+          "kind": "required",
+          "source": "A13 시트 2 G25",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_26",
+          "kind": "required",
+          "source": "A13 시트 2 G26",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_29",
+          "kind": "required",
+          "source": "A13 시트 2 G29",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_30",
+          "kind": "required",
+          "source": "A13 시트 2 G30",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 2 I36",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 2 I23",
+          "status": "ADOPTED",
+          "target": 34
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 2 I34",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 2 I33",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 2 I32",
+          "status": "ADOPTED",
+          "target": 33
+        }
+      ],
+      "flags": [
+        "standard_general"
+      ]
+    },
+    {
+      "route": "general_transfer",
+      "sheet": 2,
+      "first": 2023,
+      "last": 2024,
+      "rules": [
+        {
+          "id": "major_foundation_24",
+          "kind": "required",
+          "source": "A13 시트 2 G24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_25",
+          "kind": "required",
+          "source": "A13 시트 2 G25",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_26",
+          "kind": "required",
+          "source": "A13 시트 2 G26",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_29",
+          "kind": "required",
+          "source": "A13 시트 2 G29",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_30",
+          "kind": "required",
+          "source": "A13 시트 2 G30",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 2 I36",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 2 I23",
+          "status": "ADOPTED",
+          "target": 34
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 2 I34",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 2 I33",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 2 I32",
+          "status": "ADOPTED",
+          "target": 33
+        }
+      ],
+      "flags": [
+        "standard_general"
+      ]
+    },
+    {
+      "route": "economics_primary_double",
+      "sheet": 6,
+      "first": 2023,
+      "last": 2024,
+      "rules": [
+        {
+          "id": "major_foundation_24",
+          "kind": "required",
+          "source": "A13 시트 6 G24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_25",
+          "kind": "required",
+          "source": "A13 시트 6 G25",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_26",
+          "kind": "required",
+          "source": "A13 시트 6 G26",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_29",
+          "kind": "required",
+          "source": "A13 시트 6 G29",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_30",
+          "kind": "required",
+          "source": "A13 시트 6 G30",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 6 I36",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 6 I23",
+          "status": "ADOPTED",
+          "target": 34
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 6 I34",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 6 I33",
+          "status": "ADOPTED",
+          "target": 36
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 6 I32",
+          "status": "ADOPTED",
+          "target": 21
+        }
+      ],
+      "flags": [
+        "standard_general"
+      ]
+    },
+    {
+      "route": "economics_secondary_double",
+      "sheet": 11,
+      "first": 2023,
+      "last": 2024,
+      "rules": [
+        {
+          "id": "major_foundation_8",
+          "kind": "required",
+          "source": "A13 시트 11 G8",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_9",
+          "kind": "required",
+          "source": "A13 시트 11 G9",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_13",
+          "kind": "required",
+          "source": "A13 시트 11 G13",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_14",
+          "kind": "required",
+          "source": "A13 시트 11 G14",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_15",
+          "kind": "required",
+          "source": "A13 시트 11 G15",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 11 I18",
+          "status": "ADOPTED",
+          "target": 36
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 11 I17",
+          "status": "ADOPTED",
+          "target": 21
+        }
+      ],
+      "flags": [
+        "statistics_requirement",
+        "primary_requirements_unverified"
+      ]
+    },
+    {
+      "route": "degree_transfer",
+      "sheet": 14,
+      "first": 2023,
+      "last": 2024,
+      "rules": [
+        {
+          "id": "major_foundation_9",
+          "kind": "required",
+          "source": "A13 시트 14 G9",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_10",
+          "kind": "required",
+          "source": "A13 시트 14 G10",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_11",
+          "kind": "required",
+          "source": "A13 시트 14 G11",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_14",
+          "kind": "required",
+          "source": "A13 시트 14 G14",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_15",
+          "kind": "required",
+          "source": "A13 시트 14 G15",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 14 I21",
+          "status": "ADOPTED",
+          "target": 58
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 14 I18",
+          "status": "ADOPTED",
+          "target": 51
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 14 I17",
+          "status": "ADOPTED",
+          "target": 36
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 14 I19",
+          "status": "ADOPTED",
+          "target": 30
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 14 I8",
+          "status": "ADOPTED",
+          "target": 4
+        }
+      ],
+      "flags": [
+        "statistics_requirement",
+        "transfer_chapel"
+      ]
+    },
+    {
+      "route": "expected_graduate_double",
+      "sheet": 15,
+      "first": 2023,
+      "last": 2024,
+      "rules": [
+        {
+          "id": "major_foundation_8",
+          "kind": "required",
+          "source": "A13 시트 15 G8",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_9",
+          "kind": "required",
+          "source": "A13 시트 15 G9",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_10",
+          "kind": "required",
+          "source": "A13 시트 15 G10",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_13",
+          "kind": "required",
+          "source": "A13 시트 15 G13",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_14",
+          "kind": "required",
+          "source": "A13 시트 15 G14",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 15 I17",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 15 I16",
+          "status": "ADOPTED",
+          "target": 33
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 15 I18",
+          "status": "ADOPTED",
+          "target": 30
+        }
+      ],
+      "flags": [
+        "statistics_requirement",
+        "prior_university_excluded"
+      ]
+    },
+    {
+      "route": "regular_single",
+      "sheet": 2,
+      "first": 2025,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_foundation_24",
+          "kind": "required",
+          "source": "A13 시트 2 D24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_25",
+          "kind": "required",
+          "source": "A13 시트 2 D25",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_26",
+          "kind": "required",
+          "source": "A13 시트 2 D26",
+          "status": "ADOPTED",
+          "codes": [
+            "STA1002"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_27",
+          "kind": "required",
+          "source": "A13 시트 2 D27",
+          "status": "ADOPTED",
+          "codes": [
+            "STA2105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_28",
+          "kind": "choose_n",
+          "source": "A13 시트 2 D28",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1003",
+            "ECO1105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_29",
+          "kind": "required",
+          "source": "A13 시트 2 D29",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_30",
+          "kind": "required",
+          "source": "A13 시트 2 D30",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_31",
+          "kind": "required",
+          "source": "A13 시트 2 D31",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 2 F36",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 2 F23",
+          "status": "ADOPTED",
+          "target": 34
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 2 F34",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 2 F33",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 2 F32",
+          "status": "ADOPTED",
+          "target": 24
+        }
+      ],
+      "flags": [
+        "standard_general"
+      ]
+    },
+    {
+      "route": "general_transfer",
+      "sheet": 2,
+      "first": 2025,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_foundation_24",
+          "kind": "required",
+          "source": "A13 시트 2 D24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_25",
+          "kind": "required",
+          "source": "A13 시트 2 D25",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_26",
+          "kind": "required",
+          "source": "A13 시트 2 D26",
+          "status": "ADOPTED",
+          "codes": [
+            "STA1002"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_27",
+          "kind": "required",
+          "source": "A13 시트 2 D27",
+          "status": "ADOPTED",
+          "codes": [
+            "STA2105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_28",
+          "kind": "choose_n",
+          "source": "A13 시트 2 D28",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1003",
+            "ECO1105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_29",
+          "kind": "required",
+          "source": "A13 시트 2 D29",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_30",
+          "kind": "required",
+          "source": "A13 시트 2 D30",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_31",
+          "kind": "required",
+          "source": "A13 시트 2 D31",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 2 F36",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 2 F23",
+          "status": "ADOPTED",
+          "target": 34
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 2 F34",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 2 F33",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 2 F32",
+          "status": "ADOPTED",
+          "target": 24
+        }
+      ],
+      "flags": [
+        "standard_general"
+      ]
+    },
+    {
+      "route": "economics_primary_double",
+      "sheet": 6,
+      "first": 2025,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_foundation_24",
+          "kind": "required",
+          "source": "A13 시트 6 D24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_25",
+          "kind": "required",
+          "source": "A13 시트 6 D25",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_26",
+          "kind": "required",
+          "source": "A13 시트 6 D26",
+          "status": "ADOPTED",
+          "codes": [
+            "STA1002"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_27",
+          "kind": "required",
+          "source": "A13 시트 6 D27",
+          "status": "ADOPTED",
+          "codes": [
+            "STA2105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_28",
+          "kind": "choose_n",
+          "source": "A13 시트 6 D28",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1003",
+            "ECO1105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_29",
+          "kind": "required",
+          "source": "A13 시트 6 D29",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_30",
+          "kind": "required",
+          "source": "A13 시트 6 D30",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_31",
+          "kind": "required",
+          "source": "A13 시트 6 D31",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 6 F36",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 6 F23",
+          "status": "ADOPTED",
+          "target": 34
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 6 F34",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 6 F33",
+          "status": "ADOPTED",
+          "target": 36
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 6 F32",
+          "status": "ADOPTED",
+          "target": 12
+        }
+      ],
+      "flags": [
+        "standard_general"
+      ]
+    },
+    {
+      "route": "economics_secondary_double",
+      "sheet": 11,
+      "first": 2025,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_foundation_8",
+          "kind": "required",
+          "source": "A13 시트 11 D8",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_9",
+          "kind": "required",
+          "source": "A13 시트 11 D9",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_10",
+          "kind": "required",
+          "source": "A13 시트 11 D10",
+          "status": "ADOPTED",
+          "codes": [
+            "STA1002"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_11",
+          "kind": "required",
+          "source": "A13 시트 11 D11",
+          "status": "ADOPTED",
+          "codes": [
+            "STA2105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_12",
+          "kind": "choose_n",
+          "source": "A13 시트 11 D12",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1003",
+            "ECO1105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_14",
+          "kind": "required",
+          "source": "A13 시트 11 D14",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_15",
+          "kind": "required",
+          "source": "A13 시트 11 D15",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_16",
+          "kind": "required",
+          "source": "A13 시트 11 D16",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 11 F18",
+          "status": "ADOPTED",
+          "target": 36
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 11 F17",
+          "status": "ADOPTED",
+          "target": 12
+        }
+      ],
+      "flags": [
+        "statistics_requirement",
+        "primary_requirements_unverified"
+      ]
+    },
+    {
+      "route": "degree_transfer",
+      "sheet": 14,
+      "first": 2025,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_foundation_9",
+          "kind": "required",
+          "source": "A13 시트 14 D9",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_10",
+          "kind": "required",
+          "source": "A13 시트 14 D10",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_11",
+          "kind": "required",
+          "source": "A13 시트 14 D11",
+          "status": "ADOPTED",
+          "codes": [
+            "STA1002"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_12",
+          "kind": "required",
+          "source": "A13 시트 14 D12",
+          "status": "ADOPTED",
+          "codes": [
+            "STA2105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_13",
+          "kind": "choose_n",
+          "source": "A13 시트 14 D13",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1003",
+            "ECO1105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_14",
+          "kind": "required",
+          "source": "A13 시트 14 D14",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_15",
+          "kind": "required",
+          "source": "A13 시트 14 D15",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_16",
+          "kind": "required",
+          "source": "A13 시트 14 D16",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 14 F21",
+          "status": "ADOPTED",
+          "target": 58
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 14 F18",
+          "status": "ADOPTED",
+          "target": 51
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 14 F17",
+          "status": "ADOPTED",
+          "target": 27
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 14 F19",
+          "status": "ADOPTED",
+          "target": 30
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 14 F8",
+          "status": "ADOPTED",
+          "target": 4
+        }
+      ],
+      "flags": [
+        "statistics_requirement",
+        "transfer_chapel"
+      ]
+    },
+    {
+      "route": "expected_graduate_double",
+      "sheet": 15,
+      "first": 2025,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_foundation_8",
+          "kind": "required",
+          "source": "A13 시트 15 D8",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_9",
+          "kind": "required",
+          "source": "A13 시트 15 D9",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_10",
+          "kind": "required",
+          "source": "A13 시트 15 D10",
+          "status": "ADOPTED",
+          "codes": [
+            "STA1002"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_11",
+          "kind": "required",
+          "source": "A13 시트 15 D11",
+          "status": "ADOPTED",
+          "codes": [
+            "STA2105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_12",
+          "kind": "choose_n",
+          "source": "A13 시트 15 D12",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1003",
+            "ECO1105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_13",
+          "kind": "required",
+          "source": "A13 시트 15 D13",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_14",
+          "kind": "required",
+          "source": "A13 시트 15 D14",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_15",
+          "kind": "required",
+          "source": "A13 시트 15 D15",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 15 F17",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 15 F16",
+          "status": "ADOPTED",
+          "target": 24
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 15 F18",
+          "status": "ADOPTED",
+          "target": 30
+        }
+      ],
+      "flags": [
+        "statistics_requirement",
+        "prior_university_excluded"
+      ]
+    },
+    {
+      "route": "global_basic_education",
+      "sheet": 5,
+      "first": 2023,
+      "last": 2023,
+      "rules": [
+        {
+          "id": "major_foundation_18",
+          "kind": "required",
+          "source": "A13 시트 5 J18",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_19",
+          "kind": "required",
+          "source": "A13 시트 5 J19",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_20",
+          "kind": "required",
+          "source": "A13 시트 5 J20",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_23",
+          "kind": "required",
+          "source": "A13 시트 5 J23",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_24",
+          "kind": "required",
+          "source": "A13 시트 5 J24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 5 L30",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 5 L27",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 5 L26",
+          "status": "ADOPTED",
+          "target": 33
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 5 L28",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 5 L17",
+          "status": "ADOPTED",
+          "target": 24
+        }
+      ],
+      "flags": [
+        "glc_general_unverified"
+      ]
+    },
+    {
+      "route": "global_basic_education",
+      "sheet": 5,
+      "first": 2024,
+      "last": 2024,
+      "rules": [
+        {
+          "id": "major_foundation_18",
+          "kind": "required",
+          "source": "A13 시트 5 G18",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_19",
+          "kind": "required",
+          "source": "A13 시트 5 G19",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_20",
+          "kind": "required",
+          "source": "A13 시트 5 G20",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_23",
+          "kind": "required",
+          "source": "A13 시트 5 G23",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_24",
+          "kind": "required",
+          "source": "A13 시트 5 G24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 5 I30",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 5 I27",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 5 I26",
+          "status": "ADOPTED",
+          "target": 33
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 5 I28",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 5 I17",
+          "status": "ADOPTED",
+          "target": 27
+        }
+      ],
+      "flags": [
+        "glc_general_unverified"
+      ]
+    },
+    {
+      "route": "global_basic_education",
+      "sheet": 5,
+      "first": 2025,
+      "last": 2025,
+      "rules": [
+        {
+          "id": "major_foundation_18",
+          "kind": "required",
+          "source": "A13 시트 5 D18",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_19",
+          "kind": "required",
+          "source": "A13 시트 5 D19",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_20",
+          "kind": "required",
+          "source": "A13 시트 5 D20",
+          "status": "ADOPTED",
+          "codes": [
+            "STA1002"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_21",
+          "kind": "required",
+          "source": "A13 시트 5 D21",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1003"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_22",
+          "kind": "required",
+          "source": "A13 시트 5 D22",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_23",
+          "kind": "required",
+          "source": "A13 시트 5 D23",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_24",
+          "kind": "required",
+          "source": "A13 시트 5 D24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_25",
+          "kind": "required",
+          "source": "A13 시트 5 D25",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 5 F30",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 5 F27",
+          "status": "ADOPTED",
+          "target": 48
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 5 F26",
+          "status": "ADOPTED",
+          "target": 24
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 5 F28",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 5 F17",
+          "status": "ADOPTED",
+          "target": 27
+        }
+      ],
+      "flags": [
+        "glc_general_unverified"
+      ]
+    },
+    {
+      "route": "commerce_undecided",
+      "sheet": 4,
+      "first": 2025,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_foundation_24",
+          "kind": "required",
+          "source": "A13 시트 4 D24",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_25",
+          "kind": "required",
+          "source": "A13 시트 4 D25",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_26",
+          "kind": "required",
+          "source": "A13 시트 4 D26",
+          "status": "ADOPTED",
+          "codes": [
+            "STA1002"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_27",
+          "kind": "required",
+          "source": "A13 시트 4 D27",
+          "status": "ADOPTED",
+          "codes": [
+            "STA2105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_28",
+          "kind": "choose_n",
+          "source": "A13 시트 4 D28",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1003",
+            "ECO1105"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_29",
+          "kind": "required",
+          "source": "A13 시트 4 D29",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_30",
+          "kind": "required",
+          "source": "A13 시트 4 D30",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_31",
+          "kind": "required",
+          "source": "A13 시트 4 D31",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 4 F33",
+          "status": "ADOPTED",
+          "target": 36
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 4 F32",
+          "status": "ADOPTED",
+          "target": 12
+        },
+        {
+          "id": "total",
+          "kind": "minimum",
+          "source": "A13 시트 4 F46",
+          "status": "ADOPTED",
+          "target": 126
+        },
+        {
+          "id": "advanced",
+          "kind": "minimum",
+          "source": "A13 시트 4 F44",
+          "status": "ADOPTED",
+          "target": 45
+        },
+        {
+          "id": "liberal",
+          "kind": "minimum",
+          "source": "A13 시트 4 F23",
+          "status": "ADOPTED",
+          "target": 34
+        }
+      ],
+      "flags": [
+        "standard_general",
+        "commerce_statistics"
+      ]
+    },
+    {
+      "route": "minor",
+      "sheet": 18,
+      "first": 2023,
+      "last": 2025,
+      "rules": [
+        {
+          "id": "major_foundation_9",
+          "kind": "required",
+          "source": "A13 시트 18 D9",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_10",
+          "kind": "required",
+          "source": "A13 시트 18 D10",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_11",
+          "kind": "required",
+          "source": "A13 시트 18 D11",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_12",
+          "kind": "required",
+          "source": "A13 시트 18 D12",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 18 F14",
+          "status": "ADOPTED",
+          "target": 24
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 18 F13",
+          "status": "ADOPTED",
+          "target": 9
+        }
+      ],
+      "flags": [
+        "minor_overlap"
+      ]
+    },
+    {
+      "route": "advanced_major",
+      "sheet": 19,
+      "first": 2023,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_foundation_15",
+          "kind": "required",
+          "source": "A13 시트 19 C15",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1103"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_16",
+          "kind": "required",
+          "source": "A13 시트 19 C16",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1104"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_foundation_17",
+          "kind": "required",
+          "source": "A13 시트 19 C17",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO1101"
+          ],
+          "group": "major_foundation",
+          "target": 1
+        },
+        {
+          "id": "major_required_18",
+          "kind": "required",
+          "source": "A13 시트 19 C18",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major_required_19",
+          "kind": "required",
+          "source": "A13 시트 19 C19",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "major",
+          "kind": "minimum",
+          "source": "A13 시트 19 E21",
+          "status": "ADOPTED",
+          "target": 60
+        },
+        {
+          "id": "major_electives",
+          "kind": "minimum",
+          "source": "A13 시트 19 E20",
+          "status": "ADOPTED",
+          "target": 33
+        },
+        {
+          "id": "ai_core",
+          "kind": "choose_n",
+          "source": "A13 시트 19 C5:C10",
+          "status": "ADOPTED",
+          "codes": [
+            "AIC2100",
+            "AIC2130",
+            "AIC2120",
+            "AIC3100",
+            "AIC2110",
+            "AIC3110"
+          ],
+          "target": 3
+        },
+        {
+          "id": "ai_application",
+          "kind": "choose_n",
+          "source": "A13 시트 19 C11:C14",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO3119",
+            "ECO3200",
+            "ECO3220",
+            "ECO4126"
+          ],
+          "target": 1
+        }
+      ],
+      "flags": [
+        "base_degree_unverified"
+      ]
+    },
+    {
+      "route": "micro_major",
+      "sheet": 20,
+      "first": 2023,
+      "last": 2026,
+      "rules": [
+        {
+          "id": "major_required_8",
+          "kind": "required",
+          "source": "A13 시트 20 C8",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2102"
+          ],
+          "group": "major_required",
+          "target": 1
+        },
+        {
+          "id": "economics_options",
+          "kind": "choose_n",
+          "source": "A13 시트 20 C9:C11",
+          "status": "ADOPTED",
+          "codes": [
+            "ECO2101",
+            "ECO3106",
+            "ECO3112"
+          ],
+          "target": 1
+        },
+        {
+          "id": "business_options",
+          "kind": "choose_n",
+          "source": "A13 시트 20 C12:C15",
+          "status": "ADOPTED",
+          "codes": [
+            "BIZ2120",
+            "BIZ2121",
+            "BIZ3147",
+            "BIZ3189"
+          ],
+          "target": 2
+        }
+      ],
+      "flags": []
+    }
+  ]
+}

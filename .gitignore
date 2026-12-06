@@ -1,0 +1,37 @@
+# Merge with framework-generated ignore rules; don't overwrite an existing file blindly.
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+coverage/
+.venv/
+.local/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.pyc
+# Never commit raw source files, personal records, browser sessions or ML exports.
+source_data/
+raw_data/
+private_data/
+uploads/
+artifacts/private/
+playwright/.auth/
+.auth/
+*.har
+*.sqlite3
+supabase/.temp/
+supabase/.branches/
+supabase/.link.json
+supabase/..link.json.*.tmp
+supabase/.supabase.lock.lease
+supabase/.supabase.lock.*.tmp
+ml/checkpoints/
+ml/datasets/private/
+*.safetensors
+*.pt
+*.log

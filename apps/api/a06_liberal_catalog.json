@@ -1,0 +1,875 @@
+{
+  "courses": {
+    "BIO1001": {
+      "category": "대학교양",
+      "page": 441
+    },
+    "BIO1002": {
+      "category": "대학교양",
+      "page": 441
+    },
+    "BIO1011": {
+      "category": "대학교양",
+      "page": 441
+    },
+    "BIO1012": {
+      "category": "대학교양",
+      "page": 441
+    },
+    "BIO1013": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "CHE1001": {
+      "category": "대학교양",
+      "page": 439
+    },
+    "CHE1002": {
+      "category": "대학교양",
+      "page": 439
+    },
+    "CHE1011": {
+      "category": "대학교양",
+      "page": 439
+    },
+    "CHE1012": {
+      "category": "대학교양",
+      "page": 439
+    },
+    "ECO1001": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "ECO1002": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "MAT1001": {
+      "category": "대학교양",
+      "page": 437
+    },
+    "MAT1002": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "MAT1011": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "MAT1012": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "MAT1016": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "MAT1017": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "PHY1001": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "PHY1002": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "PHY1011": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "PHY1012": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "STA1001": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "UCB1101": {
+      "category": "대학교양",
+      "page": 418
+    },
+    "UCB1103": {
+      "category": "대학교양",
+      "page": 418
+    },
+    "UCB1104": {
+      "category": "대학교양",
+      "page": 428
+    },
+    "UCB1105": {
+      "category": "대학교양",
+      "page": 418
+    },
+    "UCB1107": {
+      "category": "대학교양",
+      "page": 415
+    },
+    "UCB1110": {
+      "category": "대학교양",
+      "page": 415
+    },
+    "UCC1102": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "UCC1103": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "UCC1104": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCC1105": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "UCC1106": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "UCC1107": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "UCC1109": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCC1111": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "UCC1113": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCD1101": {
+      "category": "대학교양",
+      "page": 432
+    },
+    "UCD1102": {
+      "category": "대학교양",
+      "page": 418
+    },
+    "UCD1103": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "UCD1104": {
+      "category": "대학교양",
+      "page": 432
+    },
+    "UCD1105": {
+      "category": "대학교양",
+      "page": 432
+    },
+    "UCD1106": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "UCD1107": {
+      "category": "대학교양",
+      "page": 418
+    },
+    "UCE1102": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "UCE1105": {
+      "category": "대학교양",
+      "page": 415
+    },
+    "UCE1106": {
+      "category": "대학교양",
+      "page": 432
+    },
+    "UCE1107": {
+      "category": "대학교양",
+      "page": 415
+    },
+    "UCE1108": {
+      "category": "대학교양",
+      "page": 415
+    },
+    "UCF1101": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "UCF1104": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "UCG1105": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "UCG1111": {
+      "category": "대학교양",
+      "page": 428
+    },
+    "UCG1125": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "UCG1126": {
+      "category": "대학교양",
+      "page": 416
+    },
+    "UCG1130": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "UCG1137": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "UCH1102": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "UCH1103": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCH1104": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCH1105": {
+      "category": "대학교양",
+      "page": 440
+    },
+    "UCH1106": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCH1108": {
+      "category": "대학교양",
+      "page": 441
+    },
+    "UCH1109": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCH1123": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "UCI1109": {
+      "category": "대학교양",
+      "page": 432
+    },
+    "UCI1124": {
+      "category": "대학교양",
+      "page": 428
+    },
+    "UCI1136": {
+      "category": "대학교양",
+      "page": 428
+    },
+    "UCI1175": {
+      "category": "자율선택",
+      "page": 448
+    },
+    "UCJ1104": {
+      "category": "대학교양",
+      "page": 416
+    },
+    "UCJ1112": {
+      "category": "대학교양",
+      "page": 416
+    },
+    "UCJ1119": {
+      "category": "대학교양",
+      "page": 416
+    },
+    "UCJ1124": {
+      "category": "대학교양",
+      "page": 416
+    },
+    "UCJ1131": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "UCJ1135": {
+      "category": "자율선택",
+      "page": 448
+    },
+    "UCJ1137": {
+      "category": "대학교양",
+      "page": 416
+    },
+    "UCK1129": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "UCK1130": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "UCL1201": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCL1202": {
+      "category": "대학교양",
+      "page": 442
+    },
+    "UCL1205": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "YCD1001": {
+      "category": "대학교양",
+      "page": 416
+    },
+    "YCD1101": {
+      "category": "대학교양",
+      "page": 417
+    },
+    "YCD1102": {
+      "category": "대학교양",
+      "page": 417
+    },
+    "YCD1103": {
+      "category": "대학교양",
+      "page": 417
+    },
+    "YCD1104": {
+      "category": "대학교양",
+      "page": 417
+    },
+    "YCD1201": {
+      "category": "대학교양",
+      "page": 417
+    },
+    "YCD1351": {
+      "category": "대학교양",
+      "page": 417
+    },
+    "YCD1601": {
+      "category": "대학교양",
+      "page": 417
+    },
+    "YCD1602": {
+      "category": "대학교양",
+      "page": 418
+    },
+    "YCD1652": {
+      "category": "대학교양",
+      "page": 418
+    },
+    "YCD1653": {
+      "category": "대학교양",
+      "page": 418
+    },
+    "YCE1001": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "YCE1101": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "YCE1102": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "YCE1103": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "YCE1105": {
+      "category": "대학교양",
+      "page": 419
+    },
+    "YCE1202": {
+      "category": "대학교양",
+      "page": 420
+    },
+    "YCE1203": {
+      "category": "대학교양",
+      "page": 420
+    },
+    "YCE1251": {
+      "category": "대학교양",
+      "page": 420
+    },
+    "YCE1252": {
+      "category": "대학교양",
+      "page": 420
+    },
+    "YCE1253": {
+      "category": "대학교양",
+      "page": 420
+    },
+    "YCE1254": {
+      "category": "대학교양",
+      "page": 420
+    },
+    "YCE1255": {
+      "category": "대학교양",
+      "page": 420
+    },
+    "YCE1551": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "YCE1601": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "YCE1603": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "YCE1604": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "YCE1605": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "YCE1606": {
+      "category": "대학교양",
+      "page": 421
+    },
+    "YCF1102": {
+      "category": "대학교양",
+      "page": 423
+    },
+    "YCF1201": {
+      "category": "대학교양",
+      "page": 423
+    },
+    "YCF1202": {
+      "category": "대학교양",
+      "page": 423
+    },
+    "YCF1203": {
+      "category": "대학교양",
+      "page": 423
+    },
+    "YCF1301": {
+      "category": "대학교양",
+      "page": 423
+    },
+    "YCF1302": {
+      "category": "대학교양",
+      "page": 423
+    },
+    "YCF1303": {
+      "category": "대학교양",
+      "page": 423
+    },
+    "YCF1351": {
+      "category": "대학교양",
+      "page": 423
+    },
+    "YCF1352": {
+      "category": "대학교양",
+      "page": 424
+    },
+    "YCF1353": {
+      "category": "대학교양",
+      "page": 424
+    },
+    "YCF1451": {
+      "category": "대학교양",
+      "page": 426
+    },
+    "YCF1452": {
+      "category": "대학교양",
+      "page": 426
+    },
+    "YCF1453": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1501": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1502": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1503": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1551": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1552": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1553": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1601": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1602": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1603": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1604": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1605": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1606": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1607": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1651": {
+      "category": "대학교양",
+      "page": 427
+    },
+    "YCF1652": {
+      "category": "대학교양",
+      "page": 428
+    },
+    "YCG1004": {
+      "category": "대학교양",
+      "page": 428
+    },
+    "YCG1201": {
+      "category": "대학교양",
+      "page": 429
+    },
+    "YCG1402": {
+      "category": "대학교양",
+      "page": 429
+    },
+    "YCG1403": {
+      "category": "대학교양",
+      "page": 429
+    },
+    "YCG1601": {
+      "category": "대학교양",
+      "page": 429
+    },
+    "YCG1602": {
+      "category": "대학교양",
+      "page": 429
+    },
+    "YCG1701": {
+      "category": "대학교양",
+      "page": 429
+    },
+    "YCG1702": {
+      "category": "대학교양",
+      "page": 429
+    },
+    "YCG1703": {
+      "category": "대학교양",
+      "page": 430
+    },
+    "YCG1704": {
+      "category": "대학교양",
+      "page": 430
+    },
+    "YCG1801": {
+      "category": "대학교양",
+      "page": 430
+    },
+    "YCG1802": {
+      "category": "대학교양",
+      "page": 430
+    },
+    "YCG1804": {
+      "category": "대학교양",
+      "page": 430
+    },
+    "YCG1852": {
+      "category": "대학교양",
+      "page": 430
+    },
+    "YCG1853": {
+      "category": "대학교양",
+      "page": 430
+    },
+    "YCG1854": {
+      "category": "대학교양",
+      "page": 431
+    },
+    "YCG1855": {
+      "category": "대학교양",
+      "page": 431
+    },
+    "YCG1856": {
+      "category": "대학교양",
+      "page": 431
+    },
+    "YCG1857": {
+      "category": "대학교양",
+      "page": 431
+    },
+    "YCG1858": {
+      "category": "대학교양",
+      "page": 431
+    },
+    "YCG1859": {
+      "category": "대학교양",
+      "page": 432
+    },
+    "YCH1002": {
+      "category": "대학교양",
+      "page": 432
+    },
+    "YCH1201": {
+      "category": "대학교양",
+      "page": 433
+    },
+    "YCH1202": {
+      "category": "대학교양",
+      "page": 433
+    },
+    "YCH1203": {
+      "category": "대학교양",
+      "page": 433
+    },
+    "YCH1204": {
+      "category": "대학교양",
+      "page": 433
+    },
+    "YCH1301": {
+      "category": "대학교양",
+      "page": 433
+    },
+    "YCH1302": {
+      "category": "대학교양",
+      "page": 433
+    },
+    "YCH1303": {
+      "category": "대학교양",
+      "page": 433
+    },
+    "YCH1304": {
+      "category": "대학교양",
+      "page": 434
+    },
+    "YCH1601": {
+      "category": "대학교양",
+      "page": 434
+    },
+    "YCH1602": {
+      "category": "대학교양",
+      "page": 434
+    },
+    "YCH1603": {
+      "category": "대학교양",
+      "page": 434
+    },
+    "YCH1604": {
+      "category": "대학교양",
+      "page": 434
+    },
+    "YCH1605": {
+      "category": "대학교양",
+      "page": 434
+    },
+    "YCH1606": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "YCH1607": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "YCH1608": {
+      "category": "대학교양",
+      "page": 435
+    },
+    "YCI1002": {
+      "category": "대학교양",
+      "page": 436
+    },
+    "YCI1301": {
+      "category": "대학교양",
+      "page": 436
+    },
+    "YCI1701": {
+      "category": "대학교양",
+      "page": 436
+    },
+    "YCI1702": {
+      "category": "대학교양",
+      "page": 436
+    },
+    "YCI1703": {
+      "category": "대학교양",
+      "page": 436
+    },
+    "YCI1704": {
+      "category": "대학교양",
+      "page": 436
+    },
+    "YCI1705": {
+      "category": "대학교양",
+      "page": 437
+    },
+    "YCI1706": {
+      "category": "대학교양",
+      "page": 437
+    },
+    "YCI1707": {
+      "category": "대학교양",
+      "page": 437
+    },
+    "YCI1851": {
+      "category": "대학교양",
+      "page": 437
+    },
+    "YCI1853": {
+      "category": "대학교양",
+      "page": 437
+    },
+    "YCI1901": {
+      "category": "대학교양",
+      "page": 437
+    },
+    "YCJ1001": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "YCJ1002": {
+      "category": "대학교양",
+      "page": 438
+    },
+    "YCJ1005": {
+      "category": "대학교양",
+      "page": 439
+    },
+    "YCJ1303": {
+      "category": "대학교양",
+      "page": 439
+    },
+    "YCJ1304": {
+      "category": "대학교양",
+      "page": 439
+    },
+    "YCJ1305": {
+      "category": "대학교양",
+      "page": 439
+    },
+    "YCK1102": {
+      "category": "대학교양",
+      "page": 441
+    },
+    "YCK1103": {
+      "category": "대학교양",
+      "page": 441
+    },
+    "YCK1104": {
+      "category": "대학교양",
+      "page": 441
+    },
+    "YCL1002": {
+      "category": "대학교양",
+      "page": 443
+    },
+    "YCL1003": {
+      "category": "대학교양",
+      "page": 443
+    },
+    "YCL1004": {
+      "category": "대학교양",
+      "page": 443
+    },
+    "YCL1201": {
+      "category": "대학교양",
+      "page": 443
+    },
+    "YCL1203": {
+      "category": "대학교양",
+      "page": 444
+    },
+    "YCL1401": {
+      "category": "대학교양",
+      "page": 444
+    },
+    "YCL1402": {
+      "category": "대학교양",
+      "page": 444
+    },
+    "YCL1601": {
+      "category": "대학교양",
+      "page": 444
+    },
+    "YCL1602": {
+      "category": "대학교양",
+      "page": 444
+    },
+    "YCS1001": {
+      "category": "대학교양",
+      "page": 444
+    },
+    "YCS1003": {
+      "category": "대학교양",
+      "page": 445
+    },
+    "YCS1004": {
+      "category": "대학교양",
+      "page": 445
+    },
+    "YCS1007": {
+      "category": "대학교양",
+      "page": 445
+    },
+    "YCS1009": {
+      "category": "대학교양",
+      "page": 446
+    },
+    "YCS1010": {
+      "category": "대학교양",
+      "page": 446
+    },
+    "YCS1011": {
+      "category": "대학교양",
+      "page": 446
+    },
+    "YCS1012": {
+      "category": "대학교양",
+      "page": 446
+    },
+    "YCS1102": {
+      "category": "대학교양",
+      "page": 447
+    },
+    "YCS1103": {
+      "category": "대학교양",
+      "page": 447
+    },
+    "YCS1104": {
+      "category": "대학교양",
+      "page": 447
+    }
+  },
+  "sha256": "38535b24b3fc8b7df6f7e4d49be6825e6a28df625c475ff498573a44d930f763",
+  "source": "A06",
+  "year": 2025
+}

@@ -1,0 +1,9 @@
+{
+  "product_commit": "c789bca84508ea9e66ac6db27b3e2f79827bb3ad",
+  "recorded_at": "2026-12-05T23:23:05.941771+09:00",
+  "datasets": {
+    "docs/evaluation/final065fix_language_release.jsonl": "bf67b64a8bbd7b788cb0b98d9b3d1ddd58083d16f3166e18a10b5aac6d7cb4a7",
+    "docs/evaluation/final065fix_language_release_independent.jsonl": "daf161f59d5a8f2c882439e9c7dd7aab4474a56ce46103b874dff6974763d3cb"
+  },
+  "scope": "First language-independent set demoted to regression after inverse RELEASE cases. Replacement independent prepared before its first execution. Agent held-out cases did not drive fixes."
+}

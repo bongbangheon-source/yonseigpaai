@@ -1,0 +1,85 @@
+{
+  "observed_on_kst": "2026-12-05",
+  "source_url": "https://economics.yonsei.ac.kr/economics/department/curriculum.do",
+  "scope": "공식 교과목 설명에서 파생한 관심 분야",
+  "courses": {
+    "ECO1003": [
+      "programming",
+      "data"
+    ],
+    "ECO1105": [
+      "programming"
+    ],
+    "ECO3104": [
+      "econometrics",
+      "statistics",
+      "data"
+    ],
+    "ECO3108": [
+      "theory"
+    ],
+    "ECO3109": [
+      "policy"
+    ],
+    "ECO3110": [
+      "policy"
+    ],
+    "ECO3114": [
+      "theory",
+      "policy"
+    ],
+    "ECO3116": [
+      "policy"
+    ],
+    "ECO3118": [
+      "finance"
+    ],
+    "ECO3119": [
+      "finance"
+    ],
+    "ECO3123": [
+      "theory"
+    ],
+    "ECO3128": [
+      "finance",
+      "econometrics",
+      "data"
+    ],
+    "ECO3130": [
+      "finance",
+      "international"
+    ],
+    "ECO3131": [
+      "international"
+    ],
+    "ECO4104": [
+      "econometrics",
+      "statistics",
+      "data"
+    ],
+    "ECO4110": [
+      "policy"
+    ]
+  },
+  "additional_sources": [
+    {
+      "url": "https://complit.yonsei.ac.kr/economics/department/curriculum.do",
+      "courses": [
+        "ECO3104",
+        "ECO3108",
+        "ECO3109",
+        "ECO3110",
+        "ECO3114",
+        "ECO3119"
+      ]
+    },
+    {
+      "url": "https://complit.yonsei.ac.kr/economics/department/guide.do",
+      "courses": [
+        "ECO1003",
+        "ECO1105"
+      ],
+      "identity_basis": "Exact Korean titles checked against the approved Yonsei catalogue"
+    }
+  ]
+}

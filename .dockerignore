@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!apps/
+!apps/api/
+!apps/api/**/*.py
+!scripts/
+!scripts/import_catalog.py
+!ml/
+!ml/review_labels.py
+!collectors/
+!collectors/yonsei/
+!collectors/yonsei/room_capacity.py

@@ -1,0 +1,29 @@
+{
+  "git_product_commit": "2d7eb1e54932aa4c6356c4c52e9b1a900a010fae",
+  "git_api_tree": "f7f4d3b63326ad9f7167ff925ac6f051add4fecc",
+  "timestamp": "2026-12-06T01:27:29.371819+09:00",
+  "data": {
+    "docs/evaluation/final065fix2r8_agent_cases.jsonl": {
+      "rows": 1000,
+      "sha256": "6b5ad3f0f55433aa56bf579f1133eb5673ad009c886d3050d68afbb9ad342183"
+    },
+    "docs/evaluation/final065fix2r8_agent_independent.jsonl": {
+      "rows": 200,
+      "sha256": "e0e50586e9cc29b9b892e7a92a55772c8fd7523294a5b5297d2223fa6ef91ac3"
+    },
+    "docs/evaluation/final065fix2r8_language_cases.jsonl": {
+      "rows": 600,
+      "sha256": "7d3a215869902b62bf7c626da53b4bf424312998dfec33527264a273a36d369d"
+    },
+    "docs/evaluation/final065fix2r8_language_independent.jsonl": {
+      "rows": 100,
+      "sha256": "714a3fd44654dae7b6204f5d6bdb58deb6184d6367da9e1019ba72d2cd50c9ac"
+    }
+  },
+  "provenance": "Synthetic counterexamples constructed before their first execution. Prior FIX independent cases are historical regression.",
+  "contracts": {
+    "agent": "final06-5-v2",
+    "raw_language": "final05-fix-language-v1",
+    "semantic_language": "final06-5-fix-v3"
+  }
+}

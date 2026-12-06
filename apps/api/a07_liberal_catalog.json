@@ -1,0 +1,798 @@
+{
+  "courses": {
+    "ECO1001": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "경제학입문"
+    },
+    "ECO1002": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "경제학개론"
+    },
+    "STA1001": {
+      "category": "대학교양",
+      "identity_page": 438,
+      "page": 196,
+      "title": "통계학입문"
+    },
+    "UCB1101": {
+      "category": "대학교양",
+      "identity_page": 418,
+      "page": 196,
+      "title": "한국근현대사"
+    },
+    "UCB1103": {
+      "category": "대학교양",
+      "identity_page": 418,
+      "page": 196,
+      "title": "서양문화의유산"
+    },
+    "UCB1104": {
+      "category": "대학교양",
+      "identity_page": 428,
+      "page": 196,
+      "title": "철학과윤리"
+    },
+    "UCB1105": {
+      "category": "대학교양",
+      "identity_page": 418,
+      "page": 196,
+      "title": "서양철학사"
+    },
+    "UCB1107": {
+      "category": "대학교양",
+      "identity_page": 415,
+      "page": 196,
+      "title": "문학의이해"
+    },
+    "UCB1110": {
+      "category": "대학교양",
+      "identity_page": 415,
+      "page": 196,
+      "title": "미학"
+    },
+    "UCC1103": {
+      "category": "대학교양",
+      "identity_page": 440,
+      "page": 197,
+      "title": "물질문명의명암"
+    },
+    "UCC1104": {
+      "category": "대학교양",
+      "identity_page": 442,
+      "page": 197,
+      "title": "현대생명론"
+    },
+    "UCC1105": {
+      "category": "대학교양",
+      "identity_page": 440,
+      "page": 197,
+      "title": "지구의생성과진화"
+    },
+    "UCC1106": {
+      "category": "대학교양",
+      "identity_page": 440,
+      "page": 197,
+      "title": "우주의이해"
+    },
+    "UCC1107": {
+      "category": "대학교양",
+      "identity_page": 440,
+      "page": 197,
+      "title": "기후와문명"
+    },
+    "UCC1109": {
+      "category": "대학교양",
+      "identity_page": 442,
+      "page": 197,
+      "title": "생명과학이란무엇인가"
+    },
+    "UCC1111": {
+      "category": "대학교양",
+      "identity_page": 438,
+      "page": 196,
+      "title": "인문사회수학"
+    },
+    "UCC1113": {
+      "category": "대학교양",
+      "identity_page": 442,
+      "page": 197,
+      "title": "생명과학의세계"
+    },
+    "UCD1102": {
+      "category": "대학교양",
+      "identity_page": 418,
+      "page": 196,
+      "title": "현대사회와심리학"
+    },
+    "UCD1103": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "현대사회와경제"
+    },
+    "UCD1105": {
+      "category": "대학교양",
+      "identity_page": 432,
+      "page": 196,
+      "title": "시민사회와자원봉사"
+    },
+    "UCD1106": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "현대사회의법과권리"
+    },
+    "UCD1107": {
+      "category": "대학교양",
+      "identity_page": 418,
+      "page": 196,
+      "title": "우리교육의어제와오늘"
+    },
+    "UCE1102": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "미술사"
+    },
+    "UCE1105": {
+      "category": "대학교양",
+      "identity_page": 415,
+      "page": 196,
+      "title": "영화의이해"
+    },
+    "UCE1107": {
+      "category": "대학교양",
+      "identity_page": 415,
+      "page": 196,
+      "title": "음악사"
+    },
+    "UCE1108": {
+      "category": "대학교양",
+      "identity_page": 415,
+      "page": 196,
+      "title": "디자인과문화"
+    },
+    "UCF1101": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "정보사회와디지털리터러시"
+    },
+    "UCF1104": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "세계화시대의국제관계"
+    },
+    "UCG1105": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "동아시아와인류문명"
+    },
+    "UCG1111": {
+      "category": "대학교양",
+      "identity_page": 428,
+      "page": 196,
+      "title": "철학과방법"
+    },
+    "UCG1125": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "화면위에쓴역사"
+    },
+    "UCG1126": {
+      "category": "대학교양",
+      "identity_page": 416,
+      "page": 196,
+      "title": "그리스로마시대의시문학과사상"
+    },
+    "UCG1130": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "동아시아신화기행"
+    },
+    "UCG1137": {
+      "category": "대학교양",
+      "identity_page": 438,
+      "page": 196,
+      "title": "수사학과합리적소통"
+    },
+    "UCH1102": {
+      "category": "대학교양",
+      "identity_page": 440,
+      "page": 197,
+      "title": "지구와우주"
+    },
+    "UCH1103": {
+      "category": "대학교양",
+      "identity_page": 442,
+      "page": 197,
+      "title": "물질과생명"
+    },
+    "UCH1104": {
+      "category": "대학교양",
+      "identity_page": 442,
+      "page": 197,
+      "title": "바이오시스템과환경"
+    },
+    "UCH1105": {
+      "category": "대학교양",
+      "identity_page": 440,
+      "page": 197,
+      "title": "지구와환경"
+    },
+    "UCH1106": {
+      "category": "대학교양",
+      "identity_page": 442,
+      "page": 197,
+      "title": "생물과인간생활"
+    },
+    "UCH1108": {
+      "category": "대학교양",
+      "identity_page": 441,
+      "page": 197,
+      "title": "환경과대기"
+    },
+    "UCH1109": {
+      "category": "대학교양",
+      "identity_page": 442,
+      "page": 197,
+      "title": "환경재난의과학적이해"
+    },
+    "UCI1109": {
+      "category": "대학교양",
+      "identity_page": 432,
+      "page": 196,
+      "title": "법과사회질서"
+    },
+    "UCI1124": {
+      "category": "대학교양",
+      "identity_page": 428,
+      "page": 196,
+      "title": "페미니즘의이해"
+    },
+    "UCI1175": {
+      "category": "자율선택",
+      "identity_page": 448,
+      "page": 197,
+      "title": "연세정신과인권"
+    },
+    "UCJ1104": {
+      "category": "대학교양",
+      "identity_page": 416,
+      "page": 196,
+      "title": "한국미술사"
+    },
+    "UCJ1112": {
+      "category": "대학교양",
+      "identity_page": 416,
+      "page": 196,
+      "title": "시각예술의이해"
+    },
+    "UCJ1119": {
+      "category": "대학교양",
+      "identity_page": 416,
+      "page": 196,
+      "title": "한국영화의이해"
+    },
+    "UCJ1124": {
+      "category": "대학교양",
+      "identity_page": 416,
+      "page": 196,
+      "title": "문화콘텐츠와창조적상상력"
+    },
+    "UCJ1131": {
+      "category": "대학교양",
+      "identity_page": 421,
+      "page": 196,
+      "title": "고급실용문쓰기"
+    },
+    "UCK1129": {
+      "category": "대학교양",
+      "identity_page": 421,
+      "page": 196,
+      "title": "문화로배우는생활프랑스어"
+    },
+    "UCL1201": {
+      "category": "대학교양",
+      "identity_page": 442,
+      "page": 197,
+      "title": "현대인의생활영양"
+    },
+    "UCL1205": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "현대사회와정신건강"
+    },
+    "YCD1101": {
+      "category": "대학교양",
+      "identity_page": 417,
+      "page": 196,
+      "title": "문학환경과곁사슬문학의이해"
+    },
+    "YCD1103": {
+      "category": "대학교양",
+      "identity_page": 417,
+      "page": 196,
+      "title": "세계문학과사회적상상력"
+    },
+    "YCD1104": {
+      "category": "대학교양",
+      "identity_page": 417,
+      "page": 196,
+      "title": "세계문학감상여행"
+    },
+    "YCD1201": {
+      "category": "대학교양",
+      "identity_page": 417,
+      "page": 196,
+      "title": "한국문학과문화읽기"
+    },
+    "YCD1351": {
+      "category": "대학교양",
+      "identity_page": 417,
+      "page": 196,
+      "title": "중부유럽의문화와예술"
+    },
+    "YCD1602": {
+      "category": "대학교양",
+      "identity_page": 418,
+      "page": 196,
+      "title": "대중음악의이해"
+    },
+    "YCD1652": {
+      "category": "대학교양",
+      "identity_page": 418,
+      "page": 196,
+      "title": "문학과영상예술"
+    },
+    "YCD1653": {
+      "category": "대학교양",
+      "identity_page": 418,
+      "page": 196,
+      "title": "아시아영화탐색"
+    },
+    "YCE1001": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "신화와철학"
+    },
+    "YCE1101": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "역사란무엇인가"
+    },
+    "YCE1102": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "동서문화교류와역사"
+    },
+    "YCE1103": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "전통문화와세계교류"
+    },
+    "YCE1105": {
+      "category": "대학교양",
+      "identity_page": 419,
+      "page": 196,
+      "title": "인류의기원과진화"
+    },
+    "YCE1202": {
+      "category": "대학교양",
+      "identity_page": 420,
+      "page": 196,
+      "title": "동아시아역사분쟁과한국"
+    },
+    "YCE1203": {
+      "category": "대학교양",
+      "identity_page": 420,
+      "page": 196,
+      "title": "서울의역사와문화"
+    },
+    "YCE1251": {
+      "category": "대학교양",
+      "identity_page": 420,
+      "page": 196,
+      "title": "전쟁과역사"
+    },
+    "YCE1254": {
+      "category": "대학교양",
+      "identity_page": 420,
+      "page": 196,
+      "title": "이데올로기와역사의대화"
+    },
+    "YCE1255": {
+      "category": "대학교양",
+      "identity_page": 420,
+      "page": 196,
+      "title": "유럽도시문화공간으로읽는역사"
+    },
+    "YCE1551": {
+      "category": "대학교양",
+      "identity_page": 421,
+      "page": 196,
+      "title": "현대사회의데이팅과결혼"
+    },
+    "YCE1601": {
+      "category": "대학교양",
+      "identity_page": 421,
+      "page": 196,
+      "title": "대인관계의심리학"
+    },
+    "YCE1604": {
+      "category": "대학교양",
+      "identity_page": 421,
+      "page": 196,
+      "title": "성과성차의심리"
+    },
+    "YCE1606": {
+      "category": "대학교양",
+      "identity_page": 421,
+      "page": 196,
+      "title": "스트레스의과학과적응의삶"
+    },
+    "YCF1102": {
+      "category": "대학교양",
+      "identity_page": 423,
+      "page": 196,
+      "title": "언어의세계"
+    },
+    "YCF1652": {
+      "category": "대학교양",
+      "identity_page": 428,
+      "page": 196,
+      "title": "수어"
+    },
+    "YCG1004": {
+      "category": "대학교양",
+      "identity_page": 428,
+      "page": 196,
+      "title": "인문학에길을묻다"
+    },
+    "YCG1201": {
+      "category": "대학교양",
+      "identity_page": 429,
+      "page": 196,
+      "title": "인간의역사와미래의인간"
+    },
+    "YCG1402": {
+      "category": "대학교양",
+      "identity_page": 429,
+      "page": 196,
+      "title": "소비와윤리"
+    },
+    "YCG1403": {
+      "category": "대학교양",
+      "identity_page": 429,
+      "page": 196,
+      "title": "포스트휴먼시대의기독교윤리적이슈"
+    },
+    "YCG1702": {
+      "category": "대학교양",
+      "identity_page": 429,
+      "page": 196,
+      "title": "기독교윤리와사회적책임"
+    },
+    "YCG1703": {
+      "category": "대학교양",
+      "identity_page": 430,
+      "page": 196,
+      "title": "여성주의와기독교"
+    },
+    "YCG1704": {
+      "category": "대학교양",
+      "identity_page": 430,
+      "page": 196,
+      "title": "기독교와서구문명"
+    },
+    "YCG1801": {
+      "category": "대학교양",
+      "identity_page": 430,
+      "page": 196,
+      "title": "전생애발달과자기이해"
+    },
+    "YCG1802": {
+      "category": "대학교양",
+      "identity_page": 430,
+      "page": 196,
+      "title": "행복의과학"
+    },
+    "YCG1852": {
+      "category": "대학교양",
+      "identity_page": 430,
+      "page": 196,
+      "title": "불교와동서문화교류"
+    },
+    "YCG1853": {
+      "category": "대학교양",
+      "identity_page": 430,
+      "page": 196,
+      "title": "문명과질병"
+    },
+    "YCG1854": {
+      "category": "대학교양",
+      "identity_page": 431,
+      "page": 196,
+      "title": "사랑과결혼"
+    },
+    "YCG1855": {
+      "category": "대학교양",
+      "identity_page": 431,
+      "page": 196,
+      "title": "포스트시대의갈등이해와해결의논법"
+    },
+    "YCG1858": {
+      "category": "대학교양",
+      "identity_page": 431,
+      "page": 196,
+      "title": "가족공동체와정상성"
+    },
+    "YCG1859": {
+      "category": "대학교양",
+      "identity_page": 432,
+      "page": 196,
+      "title": "지적재산제도와경제사회"
+    },
+    "YCH1203": {
+      "category": "대학교양",
+      "identity_page": 433,
+      "page": 196,
+      "title": "현대사회와행정"
+    },
+    "YCH1302": {
+      "category": "대학교양",
+      "identity_page": 433,
+      "page": 196,
+      "title": "진보와보수"
+    },
+    "YCH1303": {
+      "category": "대학교양",
+      "identity_page": 433,
+      "page": 196,
+      "title": "대한민국의산업화와민주화"
+    },
+    "YCH1304": {
+      "category": "대학교양",
+      "identity_page": 434,
+      "page": 196,
+      "title": "서구도시에새겨진근대의동향"
+    },
+    "YCH1602": {
+      "category": "대학교양",
+      "identity_page": 434,
+      "page": 196,
+      "title": "헌법의이해"
+    },
+    "YCH1603": {
+      "category": "대학교양",
+      "identity_page": 434,
+      "page": 196,
+      "title": "가족생활과법"
+    },
+    "YCH1604": {
+      "category": "대학교양",
+      "identity_page": 434,
+      "page": 196,
+      "title": "인권정책과법"
+    },
+    "YCH1606": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "범죄와형벌"
+    },
+    "YCH1607": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "법치국가의행정과법"
+    },
+    "YCH1608": {
+      "category": "대학교양",
+      "identity_page": 435,
+      "page": 196,
+      "title": "법치국가와형벌권집행"
+    },
+    "YCI1002": {
+      "category": "대학교양",
+      "identity_page": 436,
+      "page": 196,
+      "title": "세계평화와발전의국제관계"
+    },
+    "YCI1301": {
+      "category": "대학교양",
+      "identity_page": 436,
+      "page": 196,
+      "title": "인권과세계시민주의"
+    },
+    "YCI1701": {
+      "category": "대학교양",
+      "identity_page": 436,
+      "page": 196,
+      "title": "중국문화의이해"
+    },
+    "YCI1702": {
+      "category": "대학교양",
+      "identity_page": 436,
+      "page": 196,
+      "title": "독일문화와예술"
+    },
+    "YCI1703": {
+      "category": "대학교양",
+      "identity_page": 436,
+      "page": 196,
+      "title": "프랑스문화와예술"
+    },
+    "YCI1704": {
+      "category": "대학교양",
+      "identity_page": 436,
+      "page": 196,
+      "title": "러시아문화와예술"
+    },
+    "YCI1705": {
+      "category": "대학교양",
+      "identity_page": 437,
+      "page": 196,
+      "title": "스페인의문화와예술"
+    },
+    "YCI1851": {
+      "category": "대학교양",
+      "identity_page": 437,
+      "page": 196,
+      "title": "소비와패션트렌드"
+    },
+    "YCI1853": {
+      "category": "대학교양",
+      "identity_page": 437,
+      "page": 196,
+      "title": "글로벌리더십"
+    },
+    "YCI1901": {
+      "category": "대학교양",
+      "identity_page": 437,
+      "page": 196,
+      "title": "국제사회와법이야기"
+    },
+    "YCJ1001": {
+      "category": "대학교양",
+      "identity_page": 438,
+      "page": 196,
+      "title": "수학과금융사회"
+    },
+    "YCJ1002": {
+      "category": "대학교양",
+      "identity_page": 438,
+      "page": 196,
+      "title": "수학과생명과학"
+    },
+    "YCJ1303": {
+      "category": "대학교양",
+      "identity_page": 439,
+      "page": 196,
+      "title": "머신러닝을위한기초수학"
+    },
+    "YCJ1304": {
+      "category": "대학교양",
+      "identity_page": 439,
+      "page": 196,
+      "title": "빅데이터속의수학"
+    },
+    "YCJ1305": {
+      "category": "대학교양",
+      "identity_page": 439,
+      "page": 196,
+      "title": "데이터기반의사결정과갈등관리리더십"
+    },
+    "YCK1102": {
+      "category": "대학교양",
+      "identity_page": 441,
+      "page": 197,
+      "title": "천문학과우주기술"
+    },
+    "YCK1103": {
+      "category": "대학교양",
+      "identity_page": 441,
+      "page": 197,
+      "title": "현대문명과물질"
+    },
+    "YCL1004": {
+      "category": "대학교양",
+      "identity_page": 443,
+      "page": 197,
+      "title": "인간관계의신경생물학적이해"
+    },
+    "YCL1203": {
+      "category": "대학교양",
+      "identity_page": 444,
+      "page": 197,
+      "title": "삶과성"
+    },
+    "YCL1401": {
+      "category": "대학교양",
+      "identity_page": 444,
+      "page": 197,
+      "title": "삶과건강과학"
+    },
+    "YCL1402": {
+      "category": "대학교양",
+      "identity_page": 444,
+      "page": 197,
+      "title": "건강과운동"
+    },
+    "YCL1601": {
+      "category": "대학교양",
+      "identity_page": 444,
+      "page": 197,
+      "title": "생명과학과삶"
+    },
+    "YCS1003": {
+      "category": "대학교양",
+      "identity_page": 445,
+      "page": 197,
+      "title": "인공지능의이해와활용"
+    },
+    "YCS1004": {
+      "category": "대학교양",
+      "identity_page": 445,
+      "page": 197,
+      "title": "빅데이터와지식탐사"
+    },
+    "YCS1009": {
+      "category": "대학교양",
+      "identity_page": 446,
+      "page": 197,
+      "title": "세상을변화시키는프로그래밍"
+    },
+    "YCS1011": {
+      "category": "대학교양",
+      "identity_page": 446,
+      "page": 197,
+      "title": "딥러닝기초및응용"
+    },
+    "YCS1012": {
+      "category": "대학교양",
+      "identity_page": 446,
+      "page": 197,
+      "title": "데이터로이해하는세상"
+    },
+    "YCS1102": {
+      "category": "대학교양",
+      "identity_page": 447,
+      "page": 197,
+      "title": "컴퓨터시스템과피지컬컴퓨팅"
+    },
+    "YCS1103": {
+      "category": "대학교양",
+      "identity_page": 447,
+      "page": 197,
+      "title": "알고리즘의단계적사고"
+    },
+    "YCS1104": {
+      "category": "대학교양",
+      "identity_page": 447,
+      "page": 197,
+      "title": "데이터과학의이해와응용"
+    }
+  },
+  "identity_source": {
+    "sha256": "38535b24b3fc8b7df6f7e4d49be6825e6a28df625c475ff498573a44d930f763",
+    "source": "A06",
+    "year": 2025
+  },
+  "sha256": "67da34e6bb8a3e9f2d13c0154e9ad906dfbc1fc6671fc98223f0f60e1211e28e",
+  "source": "A07",
+  "year": 2026
+}

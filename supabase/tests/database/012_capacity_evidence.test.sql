@@ -1,0 +1,13 @@
+begin;
+create extension if not exists pgtap with schema extensions;
+set local search_path=public,extensions;
+select plan(5);
+select ok(not has_table_privilege('anon','private.capacity_room_observations','select'),'room observations private');
+select ok(not has_table_privilege('authenticated','private.portal_collection_snapshots','select'),'raw portal observations private');
+set local role anon;
+select is(jsonb_array_length(public.query_yonsei_capacity(requested_course=>'ZZZ9999')->'items'),0,'unknown course empty');
+select is(jsonb_array_length(public.query_yonsei_capacity(requested_room=>'zzzz-placeholder')->'rooms'),0,'unknown room empty');
+select throws_ok($q$select public.query_yonsei_capacity()$q$,'22023',null,'queries require identifying scope');
+reset role;
+select * from finish();
+rollback;
